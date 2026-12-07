@@ -16,7 +16,7 @@ This is a work of fiction. Names, characters, places, events, and incidents are 
 
 Wee sensed an approaching apocalypse in his bones. The sky flickered endlessly. Fireballs hurled toward a horizon where something vast devoured all that ventured near. His tribe, the most advanced species evolving on their planet, dismissed all of it as another spell of bad weather.
 
-At sixteen, Wee disappointed his mother. While his cousins struck at prey at first sight, Wee had to clear a why before swinging his flint. That pause had branded him as a loser among his peers. Only a few had seen him felling ferocious beasts with his own gadgets.
+At sixteen, Wee disappointed his mother. While his cousins struck at prey at first sight, Wee had to clear a *why* before swinging his flint. That pause had branded him as a loser among his peers. Only a few had seen him felling ferocious beasts with his own gadgets.
 
 ![Wee examining the mysterious object](Pictures/Wee.jpg)
 
