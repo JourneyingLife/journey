@@ -22,7 +22,7 @@ At sixteen, Wee disappointed his mother. While his cousins struck at prey at fir
 
 But even for him the object planted on their hammock defied comprehension. Its symmetry surpassed anything he had seen. A geometry that did not belong to bone or flint.
 
-He barely heard the wail that went off to warn the sighting of haunters at woods at lower grounds. Wee's tribe were at the brink of losing their hill, the only habitable land on their planet. They desperately sought a device to deter the vandals.
+He barely heard the wail that went off to warn the sighting of haunters at woods at lower grounds. Wee's tribe were at the brink of losing their hill, the only habitable land on their planet. They desperately sought a device to deter the vandals. The object on the hammock looked like a gate-bar they could all haul to raise a barrier.
 
 He gripped the lever one more time. It would not budge, as ever. He held on.
 
@@ -43,7 +43,7 @@ Lee did not wait for the briefing. "Then use what Earth left us. You hold the lo
 
 Earth scientists had enhanced their empathy pathways, bridging a gap that once kept marine minds from complex reasoning.
 
-Everyone in the hall knew what that meant. Krish went on. "The Gods seeded life here eight hundred million years ago, drawn by the mix of elements and motions around our sun. Now we are sliding into a tidal lock. One face of the world would bake while the other would freeze. Life will be impossible."
+Everyone in the hall knew what that meant. Krish went on. "The Gods seeded life here eight hundred million years ago, drawn by the mix of elements and motions around our sun. But now we are sliding into a tidal lock. One face of the world would bake while the other would freeze. Life will be impossible."
 
 Lee cut to the point. "So our time here is running out. Haven't we identified PL67 as our next home? Endgame is a supreme house's call. You can't veto."
 
@@ -88,7 +88,7 @@ Amid the sculptures streaming past they nearly missed the ring-bound Dancing Lor
 
 Tory was startled and would not guess an answer he did not have. He mumbled, "The mystic Lord who was comprehended as incomprehensible," and called Krish on teleview.
 
-"This statue is not the missing answer we came for," Tory said. "If we leave the halls we already know, we can lose the crew in the dark."
+"I cannot say this is the missing answer we came for," Tory said. "If we leave the halls we already know, we can lose the crew in the dark."
 
 Krish pulled Lee into the line, adhering to protocol. "Go deeper. The old turtles go there to die. If anyone could fathom the hardest, it is Daisy."
 
@@ -133,9 +133,9 @@ The shift began when a seven-year-old in a warring land needed a heart. Her matc
 
 ![Medical professionals from different nations collaborating over a holographic network showing organ donor matches across continents](Pictures/Global%20organ%20donation%20network%20in%20action.jpg)
 
-Within three generations, "enemy nations" became archaic. How do you despise the people whose gift gave your child another sunrise?
+Within three generations, the term "enemy nation" became archaic. How do you despise the people whose gift gave your child another sunrise?
 
-Daisy's voice thinned. "Go find a friendly wormhole to send your Species Ship through."
+Daisy's voice thinned again. "Go find a friendly wormhole to send your Species Ship through."
 
 She drew one more breath. "Make the scriptures layman-readable. When the same cosmic scripts arrived in different lands on earth, each tribe claimed their reading as the only true God. They fought over translations of the same message. Cost them millions of lives to learn what should have been clear from the start."
 
@@ -143,7 +143,7 @@ She drew one more breath. "Make the scriptures layman-readable. When the same co
 
 That was the order. They had a path to 67. Biologists began selecting the DNA sequences to transport. Space engineers timed the crossing from Venus-2 to 67 at seven thousand years through wormhole W31.
 
-That was only the way in. They did not yet have a way to keep 67 alive. The same wound exhibited reversal characteristics matching that world. That reversal was the later escape, if they could finish the unread part: move the last world before Phoenix swallowed it, and the same scar might open toward a planet already waiting, fully habitable. Journey had shown the door. How to wake the mover, how to aim it, and who would pull were still unsolved.
+That was only the way in. They did not yet have a way to keep 67 alive. A meek possibility remained: the same wound in the wormhole could exhibit reversal characteristics matching that world. That reversal was the later escape, if they could finish the unread part: move the last world before Phoenix swallowed it, and that wound might open toward a planet already waiting, fully habitable. Journey had shown the door. How to wake the mover, how to aim it, and who would pull were still unsolved.
 
 The gap stayed wide open: a billion years to raise a scientifically advanced species, fifty million years until Phoenix preyed on their world.
 
@@ -185,7 +185,7 @@ On the last world the haunters were on the ridge. Wee still did not know what sl
 
 The high ground was already lost. Haunters came down through the smoke. Nomads and herds stampeded past the hammocks. Volcanoes tore the far horizon.
 
-Wee's hands were heavily bleeding on the handle. His tribe threw their weight onto it with him. Flint met the first haunter at the edge of the hammock. A cousin went down under a second haunter's stone. They did not let go.
+Wee's hands were heavily bleeding on the handle. His tribe threw their weight onto it with him, as if a buried bar would rise and wall the hammock. Flint met the first haunter at the edge. A cousin went down under a second haunter's stone. They did not let go.
 
 ![Wee and his tribe struggling to pull a massive lever from the ground, with the mysterious object beginning to glow](Pictures/The%20weapon.jpg)
 
@@ -215,6 +215,8 @@ The lever had moved. Under the hammock an exo-fusion propeller, planted long bef
 
 **Will they succeed?**
 
+The theories the chapters only touch are argued after the story, in Bloopers and References.
+
 ---
 
 ## ABOUT THE NOVEL
@@ -234,7 +236,7 @@ Civilizations move as their suns cool: first through our solar system, then to V
 
 ## BLOOPERS AND REFERENCES
 
-Story line, then the blooper, then the sources. The sources are background, not proof.
+The chapters name the theories. This classroom argues them. Story line, then the blooper, then the sources. The sources are background, not proof.
 
 ---
 
@@ -257,7 +259,7 @@ Lecturer: In the gallery they argue anyway. The hall still needs both.
 ### Chapter 1 — why this world was seeded, and why it is dying
 
 *In the story:* "The Gods seeded life here eight hundred million years ago, drawn by the mix of elements and motions around our sun."  
-*In the story:* "Now we are sliding into a tidal lock. One face of the world would bake while the other would freeze."
+*In the story:* "But now we are sliding into a tidal lock. One face of the world would bake while the other would freeze."
 
 Lecturer: Eight hundred million years of the right mix. Then spin dies. One face bakes. One face freezes.
 
