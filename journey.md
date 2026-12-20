@@ -1,7 +1,6 @@
 # JOURNEY
 ## *A Tale Across Time and Space*
 
-Fiction by Kamalakannan Vasavaiah and friends. https://github.com/JourneyingLife/journey  
 Drafted with AI assistance. Pictures with ChatGPT and Sora.
 
 ---
