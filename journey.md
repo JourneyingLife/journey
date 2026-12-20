@@ -20,9 +20,9 @@ At sixteen, Wee disappointed his mother. While his cousins struck at prey at fir
 
 ![Wee examining the mysterious object](Pictures/Wee.jpg)
 
-But even for him the object planted on their hammock defied comprehension. Its symmetry surpassed anything he had seen. A geometry that did not belong to bone or flint.
+But even for him the object planted on their hammock defied comprehension. Its symmetry surpassed anything he had seen. A geometry that did not belong to bone or flint. Only a shaft stood proud of the ground.
 
-He barely heard the wail that went off to warn the sighting of haunters at woods at lower grounds. Wee's tribe were at the brink of losing their hill, the only habitable land on their planet. They desperately sought a device to deter the vandals. The object on the hammock looked like a gate-bar they could all haul to raise a barrier.
+A steep gorge cut the hill off on all sides. One log span was the only way in from the lower woods. He barely heard the wail that went off to warn the sighting of haunters on that span. Wee's tribe were at the brink of losing their hill, the only habitable land on their planet. They desperately sought a device to deter the vandals. If they hauled the shaft, they believed the span would dump into the gorge.
 
 He gripped the lever one more time. It would not budge, as ever. He held on.
 
@@ -183,9 +183,9 @@ On the last world the haunters were on the ridge. Wee still did not know what sl
 
 ![Volcanic eruptions on the horizon with dark smoke clouds, while tribal figures flee across a barren landscape](Pictures/Tribes%20escaping%20apocalypse.jpg)
 
-The high ground was already lost. Haunters came down through the smoke. Nomads and herds stampeded past the hammocks. Volcanoes tore the far horizon.
+The high ground was already lost. Some haunters had already crossed. More were still on the span. Nomads and herds stampeded past the hammocks. Volcanoes tore the far horizon.
 
-Wee's hands were heavily bleeding on the handle. His tribe threw their weight onto it with him, as if a buried bar would rise and wall the hammock. Flint met the first haunter at the edge. A cousin went down under a second haunter's stone. They did not let go.
+Wee's hands were heavily bleeding on the handle. His tribe threw their weight onto it with him. They meant to dump the span. They did not get the shaft free. Flint met the first haunter already on the hammock. A cousin went down under a second haunter's stone. They did not let go.
 
 ![Wee and his tribe struggling to pull a massive lever from the ground, with the mysterious object beginning to glow](Pictures/The%20weapon.jpg)
 
@@ -196,11 +196,11 @@ Finally something moved.
 ## CHAPTER 6: THE SPEAR
 ### *When the plan meets the pull*
 
-On the gallery model Nova watched the last tribe go for a weapon around her creation. "We stop," she said. "If we seed this, we arm the last of our species."
+On the gallery model Nova watched the last tribe haul on her creation to dump their only crossing. The haul was the trigger she had hidden. "We stop," she said. "I will not help them kill."
 
-The small machine would evolve on 67 among radioactive minerals. Its bionic awakening would not trigger until organic species were advanced enough to gracefully maneuver it. They had to resort to a camouflaged kick-start that would go off at any survival action such as territorial defense.
+The small machine would evolve on 67 among radioactive minerals. Its bionic awakening would not trigger until organic species were advanced enough to gracefully maneuver it. They had to hide the kick-start in a last defence.
 
-Mary would not let her pull the plan back. "You do not get to stop. Jupiter-2 hesitated and burned. We seed it. There is no alternative."
+Mary would not let her pull the plan back. "You do not get to stop. A last people kill, or they vanish. Jupiter-2 hesitated and burned. We seed it."
 
 ![Asteroids floating in space representing the remains of Jupiter 2's desperate attempt to survive](Pictures/Astroids%20from%20Venus2.jpg)
 
