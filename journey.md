@@ -22,9 +22,13 @@ At sixteen, Wee disappointed his mother. While his cousins struck at prey at fir
 
 But even for him the object planted on their hammock defied comprehension. Its symmetry surpassed anything he had seen. A geometry that did not belong to bone or flint. Only a shaft stood proud of the ground.
 
-A steep gorge cut the hill off on all sides. One log span was the only way in from the lower woods. He barely heard the wail that went off to warn the sighting of haunters on that span. Wee's tribe were at the brink of losing their hill, the only habitable land on their planet. They desperately sought a device to deter the vandals. If they hauled the shaft, they believed the span would dump into the gorge.
+Steep gorge cut the hill off on all sides. A lone log bridged the drop.
 
-He gripped the lever one more time. It would not budge, as ever. He held on.
+He barely heard the wail that went off to warn haunters on that log. Wee's tribe were at the brink of losing their hill, the only habitable land on their planet. They desperately sought a device to deter the vandals.
+
+Wee sensed the log shake a bit whenever he pulled hard on the shaft. When he gave the idea to his cousins they hardly believed, but they had no other choice.
+
+He gripped the shaft one more time. It would not budge, as ever. He held on.
 
 Above the hills the sky kept tearing and the horizon disappearing fast.
 
@@ -61,7 +65,7 @@ Journey lay in the Atlantis depths, an archaeological vault of scripts from the 
 
 ---
 
-Far ahead in time, on the last world, Wee's hands were still locked on the handle. The haunters had taken a ridge. He did not look up.
+Far ahead in time, on the last world, Wee's hands were still locked on the shaft. The haunters had taken a ridge. He did not look up.
 
 ## CHAPTER 2: THE DIVE
 ### *Into the Depths of History*
@@ -102,7 +106,7 @@ She had little time left. The dying turtle Daisy brought up all her might to dec
 
 ---
 
-The haunters came down from the ridge. Dirt shifted around the buried symmetry. Wee pulled until his shoulders burned, and still the handle held. Overhead, fireballs kept falling. The sky was not answering him. It was ending.
+The haunters came down from the ridge. Dirt shifted around the buried symmetry. Wee pulled until his shoulders burned, and still the shaft held. Overhead, fireballs kept falling. The sky was not answering him. It was ending.
 
 ## CHAPTER 3: THE ORIGIN
 ### *The Cosmic Dance*
@@ -183,17 +187,17 @@ On the last world the haunters were on the ridge. Wee still did not know what sl
 
 ![Volcanic eruptions on the horizon with dark smoke clouds, while tribal figures flee across a barren landscape](Pictures/Tribes%20escaping%20apocalypse.jpg)
 
-The high ground was already lost. Some haunters had already crossed. More were still on the span. Nomads and herds stampeded past the hammocks. Volcanoes tore the far horizon.
+The high ground was already lost. Some haunters had already crossed. More were still on the log. People and herds already on the hill stampeded past the hammocks. Volcanoes tore the far horizon.
 
-Wee's hands were heavily bleeding on the handle. His tribe threw their weight onto it with him. They meant to dump the span. They did not get the shaft free. Flint met the first haunter already on the hammock. A cousin went down under a second haunter's stone. They did not let go.
+Wee's hands were heavily bleeding on the shaft. His tribe threw their weight onto it with him. His cousins had hardly believed the log would dump. They had no other choice. They meant to dump it. Flint met the first haunter already on the hammock. A cousin went down under a second haunter's stone. They did not let go.
 
-![Wee and his tribe struggling to pull a massive lever from the ground, with the mysterious object beginning to glow](Pictures/The%20weapon.jpg)
+![Wee and his tribe struggling to pull a shaft from the ground, with the mysterious object beginning to glow](Pictures/The%20weapon.jpg)
 
-They strained together to wrench the lever from its holding ground. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
+They strained together to wrench the shaft from its holding ground. It did not come free. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
 
-Finally something moved.
+The shaft stayed planted. Something under it moved.
 
-## CHAPTER 6: THE SPEAR
+## CHAPTER 6: THE HAUL
 ### *When the plan meets the pull*
 
 On the gallery model Nova watched the last tribe haul on her creation to dump their only crossing. The haul was the trigger she had hidden. "We stop," she said. "I will not help them kill."
@@ -211,7 +215,7 @@ Mary had the last word. They seeded the machine.
 ## EPILOGUE: THE RETURN TICKET
 ### *A Journey Home*
 
-The lever had moved. Under the hammock an exo-fusion propeller, planted long before Wee's tribe began to wake, answered the pull with a tremor through the ground.
+The shaft had not come free. Under the hammock an exo-fusion propeller, planted long before Wee's tribe began to wake, answered the pull with a tremor through the ground.
 
 **Will they succeed?**
 
@@ -410,7 +414,7 @@ Lecturer: Fusion moves a world. It does not grow a child. That is Krish's wall.
 
 Lecturer: Wait five billion years. The six elements recycle. Life comes back through them, and we meet the journey again.
 
-Student: That is not an answer for Wee on the lever.
+Student: That is not an answer for Wee on the shaft.
 
 Lecturer: It is the only date the sky will give. Wee is our reverse God. The pull stays open.
 
