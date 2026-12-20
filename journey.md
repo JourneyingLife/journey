@@ -18,7 +18,7 @@ But even for him the object planted on their hammock defied comprehension. A gre
 
 Steep gorge cut their hill off. A lone span of the same iron reached the hill beyond. A seam of that metal ran from the shaft toward the crossing.
 
-![Wee gripping the iron shaft by the hammock, a great skeleton to one side, an iron span over the gorge](Pictures/Wee%20on%20the%20shaft.jpg)
+![Wee gripping the iron shaft and looking along it toward the iron span over the gorge](Pictures/Wee%20on%20the%20shaft.jpg)
 
 Wee sensed the span shake a bit whenever he pulled hard on the shaft. He called his cousins to the hammock and told them what he had found: the shaft and the span were tied. Haul it free, and the span would turn from the other hill. The entry to their hammock would be barred. They hardly believed him.
 
@@ -187,7 +187,7 @@ The high ground was already lost. Some haunters had already crossed. More were s
 
 Wee's hands were heavily bleeding on the shaft. His tribe threw their weight onto it with him. The span had not turned. The entry was not barred. They hauled to shake the haunters off the span. Flint met the first haunter already on the hammock. A cousin went down under a second haunter's stone. They did not let go.
 
-![Wee's tribe hauling the iron shaft together, a seam of light at its base, haunters still on the iron span](Pictures/The%20weapon.jpg)
+![Wee's tribe hauling the iron shaft that hinges to the same iron span, a seam of light at its base](Pictures/The%20weapon.jpg)
 
 They strained together to wrench the shaft from its holding ground. It did not come free. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
 
