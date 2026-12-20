@@ -18,7 +18,7 @@ But even for him the object planted on their hammock defied comprehension. A gre
 
 Steep gorge cut their hill off. A thin span of the same iron reached the hill beyond.
 
-![Wee at a wheel set parallel to the ground, looking toward a walkable iron span](Pictures/Wee%20on%20the%20shaft.jpg)
+![Wee at a flat iron wheel, the walkable iron span clear across the gorge](Pictures/Wee%20on%20the%20shaft.jpg)
 
 Wee sensed the span shake a bit whenever he pulled hard on the wheel. He called his cousins to the hammock and told them what he had found: the wheel and the span were tied. Turn it, and the span would turn from the other hill. The entry to their hammock would be barred. They hardly believed him.
 
@@ -187,7 +187,7 @@ The high ground was already lost. Some haunters had already crossed. More were s
 
 Wee's hands were heavily bleeding on the wheel. Two men and two women threw their weight onto it with him. The span had not turned. The entry was not barred. They hauled to shake the haunters off the span. Other cousins met them with flint. A cousin went down under a haunter's stone. They did not let go.
 
-![Wee with two men and two women on a wheel flat to the ground, fighters aside, a walkable iron span](Pictures/The%20weapon.jpg)
+![Same wheel and span: Wee's four helpers turn it while fighters clash toward the bridge](Pictures/The%20weapon.jpg)
 
 They strained together to turn the wheel. It barely moved. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
 
