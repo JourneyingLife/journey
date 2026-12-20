@@ -14,17 +14,17 @@ Wee sensed an approaching apocalypse in his bones. The sky flickered endlessly. 
 
 At sixteen, Wee disappointed his mother. While his cousins struck at prey at first sight, Wee had to clear a *why* before swinging his flint. That pause had branded him as a loser among his peers. Only a few had seen him felling ferocious beasts with his own gadgets.
 
-But even for him the object planted on their hammock defied comprehension. A great beast's skeleton lay off to the side, ribs like a broken cage. The object's symmetry surpassed anything he had seen. A geometry that did not belong to bone. Only a shaft stood proud of the ground, iron, the same pattern on every face.
+But even for him the object planted on their hammock defied comprehension. A great beast's skeleton lay off to the side, ribs like a broken cage. The object's symmetry surpassed anything he had seen. A geometry that did not belong to bone. Only an iron wheel sat close to the ground, the same pattern on every spoke.
 
-Steep gorge cut their hill off. A lone span of the same iron reached the hill beyond. A seam of that metal ran from the shaft toward the crossing.
+Steep gorge cut their hill off. A thin span of the same iron reached the hill beyond.
 
-![Wee gripping the iron shaft, looking toward a narrow iron span, haunters still nearing on the far hill](Pictures/Wee%20on%20the%20shaft.jpg)
+![Wee at the iron wheel, looking toward a thin iron span, haunters still on the adjacent hill](Pictures/Wee%20on%20the%20shaft.jpg)
 
-Wee sensed the span shake a bit whenever he pulled hard on the shaft. He called his cousins to the hammock and told them what he had found: the shaft and the span were tied. Haul it free, and the span would turn from the other hill. The entry to their hammock would be barred. They hardly believed him.
+Wee sensed the span shake a bit whenever he pulled hard on the wheel. He called his cousins to the hammock and told them what he had found: the wheel and the span were tied. Turn it, and the span would turn from the other hill. The entry to their hammock would be barred. They hardly believed him.
 
 The wail went off. Haunters were closing in. Wee's tribe were at the brink of losing their hill, the only habitable land on their planet. They desperately sought a device to deter the vandals. The cousins had no other choice.
 
-He gripped the shaft one more time. It would not budge, as ever. He held on.
+He gripped the wheel one more time. It would not budge, as ever. He held on.
 
 Above the hills the sky kept tearing, the horizon disappearing fast.
 
@@ -61,7 +61,7 @@ Journey lay in the Atlantis depths, an archaeological vault of scripts from the 
 
 ---
 
-Far ahead in time, on the last world, Wee's hands were still locked on the shaft. The haunters had taken a ridge. He did not look up.
+Far ahead in time, on the last world, Wee's hands were still locked on the wheel. The haunters had taken a ridge. He did not look up.
 
 ## CHAPTER 2: THE DIVE
 ### *Into the Depths of History*
@@ -102,7 +102,7 @@ She had little time left. The dying turtle Daisy brought up all her might to dec
 
 ---
 
-The haunters came down from the ridge. Dirt shifted around the buried symmetry. Wee pulled until his shoulders burned, and still the shaft held. Overhead, fireballs kept falling. The sky was not answering him. It was ending.
+The haunters came down from the ridge. Dirt shifted around the buried symmetry. Wee pulled until his shoulders burned, and still the wheel held. Overhead, fireballs kept falling. The sky was not answering him. It was ending.
 
 ## CHAPTER 3: THE ORIGIN
 ### *The Cosmic Dance*
@@ -185,13 +185,13 @@ On the last world the haunters were on the ridge. Wee still did not know what sl
 
 The high ground was already lost. Some haunters had already crossed. More were still on the span. People and herds already on the hill stampeded past the hammocks. Volcanoes tore the far horizon.
 
-Wee's hands were heavily bleeding on the shaft. His tribe threw their weight onto it with him. The span had not turned. The entry was not barred. They hauled to shake the haunters off the span. Flint met the first haunter already on the hammock. A cousin went down under a second haunter's stone. They did not let go.
+Wee's hands were heavily bleeding on the wheel. Five of his people threw their weight onto it with him. The span had not turned. The entry was not barred. They hauled to shake the haunters off the span. Other cousins met them with flint. A cousin went down under a haunter's stone. They did not let go.
 
-![Wee's tribe hauling the shaft, cousins throwing flint, haunters running the narrow iron span](Pictures/The%20weapon.jpg)
+![Wee and five others on the iron wheel, cousins throwing flint aside, haunters running a thin span](Pictures/The%20weapon.jpg)
 
-They strained together to wrench the shaft from its holding ground. It did not come free. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
+They strained together to turn the wheel. It barely moved. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
 
-The shaft stayed planted. Something under it moved.
+The wheel stayed planted. Something under it moved.
 
 ## CHAPTER 6: THE HAUL
 ### *When the plan meets the pull*
@@ -211,7 +211,7 @@ Mary had the last word. They seeded the machine.
 ## EPILOGUE: THE RETURN TICKET
 ### *A Journey Home*
 
-The shaft had not come free. Under the hammock an exo-fusion propeller, planted long before Wee's tribe began to wake, answered the pull with a tremor through the ground.
+The wheel had barely turned. Under the hammock an exo-fusion propeller, planted long before Wee's tribe began to wake, answered the pull with a tremor through the ground.
 
 **Will they succeed?**
 
@@ -410,7 +410,7 @@ Lecturer: Fusion moves a world. It does not grow a child. That is Krish's wall.
 
 Lecturer: Wait five billion years. The six elements recycle. Life comes back through them, and we meet the journey again.
 
-Student: That is not an answer for Wee on the shaft.
+Student: That is not an answer for Wee on the wheel.
 
 Lecturer: It is the only date the sky will give. Wee is our reverse God. The pull stays open.
 
