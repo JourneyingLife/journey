@@ -1,13 +1,10 @@
 # JOURNEY
-**Disclaimer:**
-This is a work of fiction. Names, characters, places, events, and incidents are products of the author's imagination or are used fictitiously. Any resemblance to actual persons, living or dead, or actual events is purely coincidental. The story is intended for entertainment and creative exploration only.
 ## *A Tale Across Time and Space*
-**Author:** Kamalakannan Vasavaiah and friends  
-**Source:** https://github.com/JourneyingLife/journey  
-*Narrative drafted with AI assistance (GitHub Copilot with Claude Sonnet 4.5; later revisions in Cursor). Illustrations generated with OpenAI ChatGPT 5.2 and Sora.*
+
+Fiction by Kamalakannan Vasavaiah and friends. https://github.com/JourneyingLife/journey  
+Drafted with AI assistance. Pictures with ChatGPT and Sora.
 
 ---
-
 
 ## PROLOGUE: THE LAST PLANET
 ### *Era 5 — the last world — Year 50M 253: Day 42*
