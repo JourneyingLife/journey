@@ -14,11 +14,11 @@ Wee sensed an approaching apocalypse in his bones. The sky flickered endlessly. 
 
 At sixteen, Wee disappointed his mother. While his cousins struck at prey at first sight, Wee had to clear a *why* before swinging his flint. That pause had branded him as a loser among his peers. Only a few had seen him felling ferocious beasts with his own gadgets.
 
-![Wee examining the mysterious object](Pictures/Wee.jpg)
-
 But even for him the object planted on their hammock defied comprehension. Its symmetry surpassed anything he had seen. A geometry that did not belong to bone or flint. Only a shaft stood proud of the ground.
 
 Steep gorge cut the hill off on all sides. A lone log bridged the drop.
+
+![Wee gripping the shaft by the hammock, a lone log over the gorge, fireballs in a torn sky](Pictures/Wee%20on%20the%20shaft.jpg)
 
 He barely heard the wail that went off to warn haunters on that log. Wee's tribe were at the brink of losing their hill, the only habitable land on their planet. They desperately sought a device to deter the vandals.
 
@@ -187,7 +187,7 @@ The high ground was already lost. Some haunters had already crossed. More were s
 
 Wee's hands were heavily bleeding on the shaft. His tribe threw their weight onto it with him. His cousins had hardly believed the log would dump. They had no other choice. They meant to dump it. Flint met the first haunter already on the hammock. A cousin went down under a second haunter's stone. They did not let go.
 
-![Wee and his tribe struggling to pull a shaft from the ground, with the mysterious object beginning to glow](Pictures/The%20weapon.jpg)
+![Wee's tribe hauling the shaft together, a seam of light at its base, haunters still on the log](Pictures/The%20weapon.jpg)
 
 They strained together to wrench the shaft from its holding ground. It did not come free. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
 
