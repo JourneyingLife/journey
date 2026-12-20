@@ -187,7 +187,7 @@ The high ground was already lost. Some haunters had already crossed. More were s
 
 Wee's hands were heavily bleeding on the wheel. Two men and two women threw their weight onto it with him. The span had not turned. The entry was not barred. They hauled to shake the haunters off the span. Other cousins met them with flint. A cousin went down under a haunter's stone. They did not let go.
 
-![Wee with two men and two women on the wheel, hub glowing, haunters shaken off the span](Pictures/The%20weapon.jpg)
+![Same unmoved span shaking: Wee's four helpers on the flat wheel, a fight on the near ground](Pictures/The%20weapon.jpg)
 
 They strained together to turn the wheel. It barely moved. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
 
