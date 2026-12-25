@@ -1,7 +1,7 @@
 # JOURNEY
 ## *A Tale Across Time and Space*
 
-Drafted with AI assistance. Pictures with ChatGPT and Sora.
+Drafted with AI.
 
 ---
 
@@ -14,17 +14,17 @@ Wee sensed an approaching apocalypse in his bones. The sky flickered endlessly. 
 
 At sixteen, Wee disappointed his mother. While his cousins struck at prey at first sight, Wee had to clear a *why* before swinging his flint. That pause had branded him as a loser among his peers. Only a few had seen him felling ferocious beasts with his own gadgets.
 
-But even for him the object planted on their hammock defied comprehension. A great beast's skeleton lay off to the side, ribs like a broken cage. The object's symmetry surpassed anything he had seen. A geometry that did not belong to bone. Only an iron wheel sat close to the ground, the same pattern on every spoke.
+But even for him the object planted on their hammock defied comprehension. A geometry that did not belong to bone. Two iron wheels stood close, upright, like a ship's helm.
 
 Steep gorge cut their hill off. A thin span of the same iron reached the hill beyond.
 
-![Wee at a flat iron wheel, a thinner walkable span, a few haunters distant on the far hill, the skeleton off to the side](Pictures/Wee%20on%20the%20shaft.jpg)
+![Wee at a vertical iron helm of two close wheels, a thin walkable span, a few haunters distant on the far hill](Pictures/Wee%20on%20the%20shaft.jpg)
 
-Wee sensed the span shake a bit whenever he pulled hard on the wheel. He called his cousins to the hammock and told them what he had found: the wheel and the span were tied. Turn it, and the span would turn from the other hill. The entry to their hammock would be barred. They hardly believed him.
+Wee pulled. The span shook. The wheels would not turn.
 
-The wail went off. Haunters were closing in. Wee's tribe were at the brink of losing their hill, the only habitable land on their planet. They desperately sought a device to deter the vandals. The cousins had no other choice.
+The wail went off. Haunters were closing in. Wee's tribe were at the brink of losing their hill, the only habitable land on their planet.
 
-He gripped the wheel one more time. It would not budge, as ever. He held on.
+He gripped the helm. He held on.
 
 Above the hills the sky kept tearing, the horizon disappearing fast.
 
@@ -185,13 +185,13 @@ On the last world the haunters were on the ridge. Wee still did not know what sl
 
 The high ground was already lost. Some haunters had already crossed. More were still on the span. People and herds already on the hill stampeded past the hammocks. Volcanoes tore the far horizon.
 
-Wee's hands were heavily bleeding on the wheel. Two men and two women threw their weight onto it with him, and another cousin joined the rim. The span had not turned. The entry was not barred. They hauled to shake the haunters off the span. Other cousins met them with flint. A cousin went down under a haunter's stone. They did not let go.
+Wee's hands were heavily bleeding on the helm. Two men and two women threw their weight onto it with him, and another cousin took the second wheel. They hauled both the same way to shake the haunters off the span. Other cousins met them with flint. A cousin went down under a haunter's stone. They did not let go.
 
-![Wee's people gripping the same iron wheel rim, the same steel span, a dense tribal fight on the hill](Pictures/The%20weapon.jpg)
+![Wee's people gripping the same vertical helm, the same steel span, a dense tribal fight on the hill](Pictures/The%20weapon.jpg)
 
-They strained together to turn the wheel. It barely moved. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
+They strained together. The wheels barely moved. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
 
-The wheel stayed planted. Something under it moved.
+The helm stayed planted. Something under it moved.
 
 ## CHAPTER 6: THE HAUL
 ### *When the plan meets the pull*
@@ -211,7 +211,7 @@ Mary had the last word. They seeded the machine.
 ## EPILOGUE: THE RETURN TICKET
 ### *A Journey Home*
 
-The wheel had barely turned. Under the hammock an exo-fusion propeller, planted long before Wee's tribe began to wake, answered the pull with a tremor through the ground.
+The wheels had barely turned. Under the hammock an exo-fusion propeller, planted long before Wee's tribe began to wake, answered the pull with a tremor through the ground.
 
 **Will they succeed?**
 
