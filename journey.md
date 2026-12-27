@@ -14,11 +14,11 @@ Wee sensed an approaching apocalypse in his bones. The sky flickered endlessly. 
 
 At sixteen, Wee disappointed his mother. While his cousins struck at prey at first sight, Wee had to clear a *why* before swinging his flint. That pause had branded him as a loser among his peers. Only a few had seen him felling ferocious beasts with his own gadgets.
 
-But even for him the object planted on their hammock defied comprehension. A geometry that did not belong to bone. Two iron wheels stood close, upright, like a ship's helm.
+But even for him the object planted on their hammock defied comprehension. A geometry that did not belong to bone. Two iron wheels stood close, upright. A single handle stuck from each side.
 
 Steep gorge cut their hill off. A thin span of the same iron reached the hill beyond.
 
-![Wee at a vertical iron helm of two close wheels, a thin walkable span, a few haunters distant on the far hill](Pictures/Wee%20on%20the%20shaft.jpg)
+![Wee, sixteen, at two close upright wheels with one handle on each side, a thin iron span, haunters far off](Pictures/Wee%20on%20the%20shaft.jpg)
 
 Wee pulled. The span shook. The wheels would not turn.
 
@@ -185,9 +185,9 @@ On the last world the haunters were on the ridge. Wee still did not know what sl
 
 The high ground was already lost. Some haunters had already crossed. More were still on the span. People and herds already on the hill stampeded past the hammocks. Volcanoes tore the far horizon.
 
-Wee's hands were heavily bleeding on the helm. Two men and two women threw their weight onto it with him, and another cousin took the second wheel. They hauled both the same way to shake the haunters off the span. Other cousins met them with flint. A cousin went down under a haunter's stone. They did not let go.
+Wee's hands were heavily bleeding on the helm. Two men and a woman threw their weight onto it with him. They hauled both the same way to shake the haunters off the span. Other cousins met them with flint. A cousin went down under a haunter's stone. They did not let go.
 
-![Wee's people gripping the same vertical helm, the same steel span, a dense tribal fight on the hill](Pictures/The%20weapon.jpg)
+![Wee with two men and a woman on the two side handles, cousins fighting, a few haunters falling from the shaking span](Pictures/The%20weapon.jpg)
 
 They strained together. The wheels barely moved. The haunters reached the hammock. The object warmed. A faint light rose from the seam, as if something long asleep had acknowledged the pull.
 
